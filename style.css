@@ -62,3 +62,71 @@ footer .button:hover { background: white; }
 @media (max-width: 23rem) {
   .wrap { width: calc(100% - 2rem); }
 }
+.top nav { align-items: center; }
+.language { position: relative; }
+.language summary {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .3rem .55rem;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  cursor: pointer;
+  list-style: none;
+}
+.language summary::-webkit-details-marker { display: none; }
+.language summary::after {
+  content: "";
+  width: .35rem;
+  height: .35rem;
+  margin-left: .1rem;
+  border: solid var(--accent);
+  border-width: 0 2px 2px 0;
+  transform: translateY(-.1rem) rotate(45deg);
+}
+.language summary:focus-visible { outline: 3px solid #806af9; outline-offset: 3px; }
+.flag {
+  display: inline-block;
+  width: 1.4rem;
+  height: 1rem;
+  border: 1px solid #777381;
+  border-radius: .15rem;
+}
+.flag-en {
+  background:
+    linear-gradient(90deg, transparent 43%, #c8102e 43% 57%, transparent 57%),
+    linear-gradient(transparent 40%, #c8102e 40% 60%, transparent 60%),
+    linear-gradient(90deg, transparent 39%, white 39% 61%, transparent 61%),
+    linear-gradient(transparent 34%, white 34% 66%, transparent 66%),
+    linear-gradient(150deg, transparent 46%, #c8102e 46% 52%, transparent 52%),
+    linear-gradient(30deg, transparent 48%, #c8102e 48% 54%, transparent 54%),
+    linear-gradient(150deg, transparent 42%, white 42% 58%, transparent 58%),
+    linear-gradient(30deg, transparent 42%, white 42% 58%, transparent 58%),
+    #012169;
+}
+.flag-de { background: linear-gradient(#161616 33.33%, #d00 33.33% 66.67%, #ffce00 66.67%); }
+.language-options {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 100%;
+  inset-inline-end: 0;
+  min-width: 8rem;
+  margin: 0;
+  padding: .25rem;
+  list-style: none;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--paper);
+  box-shadow: 0 .4rem 1rem #171a2a18;
+}
+.language-options a {
+  display: block;
+  padding: .35rem .65rem;
+  border-radius: .25rem;
+}
+.language-options a:hover,
+.language-options a:focus-visible,
+.language-options a[aria-current="page"] {
+  background: #eeebfc;
+  color: var(--accent);
+}
