@@ -150,3 +150,22 @@ footer .button:hover { background: white; }
 }
 .story-feature p + p { margin-top: 1rem; }
 .story-feature a { color: var(--accent); font-weight: 700; }
+
+.top .nav-linkedin {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2rem;
+  min-height: 2rem;
+  text-decoration: none;
+}
+.nav-linkedin span {
+  display: grid;
+  place-items: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: .2rem;
+  background: #0a66c2;
+  color: white;
+  font: 800 1rem/1 system-ui, sans-serif;
+}
+.nav-linkedin:hover span { background: #064785; }
