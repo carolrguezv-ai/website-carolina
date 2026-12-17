@@ -229,3 +229,43 @@ footer .button:hover { background: white; }
 @media (max-width: 38rem) {
   .recommendations-grid { grid-template-columns: 1fr; }
 }
+
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.certificate {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .5rem;
+  padding: clamp(1.15rem, 3vw, 1.75rem);
+  border-radius: 1rem;
+  background: white;
+  min-width: 0;
+}
+.certificate h3 {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  letter-spacing: -.02em;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.certificate-date {
+  color: var(--muted);
+  font-size: .9rem;
+}
+.certificate a {
+  margin-top: auto;
+  color: var(--accent);
+  font-weight: 650;
+}
+.recommendations-more .certificates-grid { margin-top: .75rem; }
+.top nav { gap: .75rem 1rem; }
+@media (max-width: 60rem) {
+  .certificates-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 38rem) {
+  .certificates-grid { grid-template-columns: 1fr; }
+}
