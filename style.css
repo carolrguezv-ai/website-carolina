@@ -169,3 +169,63 @@ footer .button:hover { background: white; }
   font: 800 1rem/1 system-ui, sans-serif;
 }
 .nav-linkedin:hover span { background: #064785; }
+
+.recommendations-intro {
+  color: var(--muted);
+  margin: -.7rem 0 1.5rem;
+}
+.recommendations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.recommendation {
+  background: white;
+  border-radius: 1rem;
+  margin: 0;
+  padding: clamp(1.15rem, 3vw, 1.75rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-width: 0;
+}
+.recommendation blockquote {
+  margin: 0;
+  color: var(--ink);
+  line-height: 1.5;
+}
+.recommendation figcaption {
+  margin-top: auto;
+  padding-top: .75rem;
+  border-top: 1px solid var(--line);
+}
+.recommendation-name {
+  font-weight: 750;
+  color: var(--accent);
+}
+.recommendation figcaption p {
+  margin-top: .2rem;
+  color: var(--muted);
+  font-size: .9rem;
+  overflow-wrap: anywhere;
+}
+.recommendations-more { margin-top: 1.25rem; }
+.recommendations-more summary {
+  color: var(--accent);
+  font-weight: 700;
+  cursor: pointer;
+  padding: .5rem 0;
+}
+.recommendations-more .recommendations-grid { margin-top: .75rem; }
+.recommendations-source {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+@media (max-width: 60rem) {
+  .recommendations-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 38rem) {
+  .recommendations-grid { grid-template-columns: 1fr; }
+}
