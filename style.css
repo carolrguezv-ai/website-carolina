@@ -404,3 +404,23 @@ footer .button:hover { background: #c6afea; }
   .workflow-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   .workflow-grid li::after { display: none; }
 }
+
+.profile { align-items: start; }
+.skills-panel {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  padding: clamp(1.15rem, 3vw, 1.65rem);
+  min-width: 0;
+}
+.skills-panel h3 {
+  font-size: 1.35rem;
+  margin: 0 0 .75rem;
+}
+.skills-panel .skills {
+  border: 0;
+  padding: 0;
+}
+.skills-panel .skills div { padding-block: .8rem; }
+.skills-panel .skills dt { font-weight: 720; }
+.skills-panel .skills dd { font-size: .92rem; }
